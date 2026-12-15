@@ -20,7 +20,7 @@
 
 ```yaml
 Name:        Francis Ponnu Cruz I
-Title:       Azure Cloud & DevOps Engineer | Microsoft Certified Trainer (MCT)
+Title:       Senior Azure Infrastructure & DevOps Engineer | Microsoft Certified Trainer (MCT)
 Company:     Wipro
 Location:    Coimbatore, Tamil Nadu, India
 Education:
@@ -30,7 +30,7 @@ Focus:       Cloud Architecture · DevOps · Security · Automation · SRE
 Status:      🟢 Open to new opportunities
 ```
 
-I'm a results-driven Azure Cloud & DevOps Engineer with **4+ years** of experience designing, automating, and securing enterprise-scale cloud infrastructure. I specialize in Infrastructure as Code, CI/CD pipelines, cloud governance, and AI-powered cloud solutions. I enjoy turning complex cloud challenges into clean, automated, and cost-efficient architectures.
+I'm a results-driven Senior Azure Infrastructure & DevOps Engineer with **5+ years** of experience designing, automating, and securing enterprise-scale cloud infrastructure. I specialise in Infrastructure as Code, CI/CD pipelines, cloud governance, and AI-powered cloud solutions. I enjoy turning complex cloud challenges into clean, automated, and cost-efficient architectures.
 
 ---
 
@@ -230,6 +230,7 @@ I'm a results-driven Azure Cloud & DevOps Engineer with **4+ years** of experien
 
 | Badge | Certification |
 |-------|--------------|
+| ![AZ-400](https://img.shields.io/badge/AZ--400-Azure_DevOps_Engineer_Expert-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: DevOps Engineer Expert |
 | ![AZ-305](https://img.shields.io/badge/AZ--305-Azure_Solutions_Architect_Expert-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Solutions Architect Expert |
 | ![AZ-104](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Administrator Associate |
 | ![AZ-500](https://img.shields.io/badge/AZ--500-Azure_Security_Engineer_Associate-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Security Engineer Associate |
