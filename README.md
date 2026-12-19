@@ -1,316 +1,97 @@
-<div align="center">
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0078D4&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Francis+Cruz+%F0%9F%91%8B;Azure+Cloud+%26+DevOps+Engineer+%E2%98%81%EF%B8%8F;Microsoft+Certified+Trainer+(MCT)+%F0%9F%8E%93;Building+Secure+%26+Scalable+Cloud+Solutions" alt="Typing SVG" /></a>
- 
-<br/>
-<a href="https://github.com/ajf013?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?color=0078D4&label=Repositories&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fajf013&logo=github&logoColor=white&style=flat" alt="GitHub Repositories" /></a>
-&nbsp;
-<img src="https://img.shields.io/badge/Joined-2020%20(%7E6%20Years)-0078D4?style=flat&logo=github&logoColor=white" alt="Joined GitHub" />
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=ajf013&label=Profile%20Views&color=0078D4&style=flat" alt="Profile Views" />
-&nbsp;
-<a href="https://github.com/ajf013"><img src="https://img.shields.io/github/followers/ajf013?label=Followers&style=flat&color=0078D4" alt="GitHub followers" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/ajf013-francis-cruz/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0078D4?style=flat&logo=linkedin" alt="LinkedIn" /></a>
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```yaml
-Name:        Francis Ponnu Cruz I
-Title:       Senior Azure Infrastructure & DevOps Engineer | Microsoft Certified Trainer (MCT)
-Company:     Wipro
-Location:    Coimbatore, Tamil Nadu, India
-Education:
-  - M.Tech in Computing Systems & Infrastructure — BITS Pilani (Wipro WILP, 2025)
-  - BCA — KG College of Arts & Science, Bharathiar University (2021)
-Focus:       Cloud Architecture · DevOps · Security · Automation · SRE
-Status:      🟢 Open to new opportunities
-```
-
-I'm a results-driven Senior Azure Infrastructure & DevOps Engineer with **5+ years** of experience designing, automating, and securing enterprise-scale cloud infrastructure. I specialise in Infrastructure as Code, CI/CD pipelines, cloud governance, and AI-powered cloud solutions. I enjoy turning complex cloud challenges into clean, automated, and cost-efficient architectures.
-
----
-
-## 🛠️ Tech Stack & Skills
-
-### ☁️ Cloud Platforms
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Alibaba Cloud](https://img.shields.io/badge/Alibaba_Cloud-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white)
-
-### ⚙️ DevOps & IaC
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=for-the-badge&logo=azure-devops&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![ARM Templates](https://img.shields.io/badge/ARM_Templates-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-
-### 🌐 Web Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 💻 Programming & Scripting
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### 🔐 Identity & Security
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Azure Key Vault](https://img.shields.io/badge/Azure_Key_Vault-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-
-### 📊 Monitoring & Operations
-![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-00C651?style=for-the-badge&logo=servicenow&logoColor=white)
-
-### 🤖 AI & Serverless
-![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge&logo=openai&logoColor=white)
-![Azure Functions](https://img.shields.io/badge/Azure_Functions-0078D4?style=for-the-badge&logo=azure-functions&logoColor=white)
-![Logic Apps](https://img.shields.io/badge/Logic_Apps-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-
----
-
-## 📂 Projects
-
-### 🤖 ATS Resume Analyzer
-> *Analyze your resume for ATS compatibility, skill gaps & get actionable improvement suggestions — powered by Azure AI.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-atsscore.fcruz.org-0078D4?style=for-the-badge)](https://atsscore.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-ATS--Resume--Score--Checker-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/ATS-Resume-Score-Checker)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **Azure OpenAI** | API | NLP-powered resume evaluation |
-| **Azure Functions (Python)** | v3.x | Serverless REST API backend |
-| **Azure Document Intelligence** | API | PDF & DOCX parsing |
-| **Azure Key Vault** | API | Zero-credential-exposure secrets management (with Managed Identity) |
-| **React** | v18.x | Frontend with real-time analysis |
-| **Azure Static Web Apps** | Cloud | Global deployment |
-
----
-
-### 🛡️ CloudSentry
-> *AI-powered security scanner for Azure subscriptions.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-cloudsentry.fcruz.org-0078D4?style=for-the-badge)](https://cloudsentry.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-CloudSentry-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/CloudSentry)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **Next.js** | v15.x | Web framework for frontend and serverless routing |
-| **TypeScript** | v5.x | Strictly typed application development |
-| **Clerk** | v5.x | User authentication and session management |
-| **Gemini** | v2.5 | Dual-AI security analysis and compliance scanning |
-| **Azure OpenAI** | API | NLP analysis of subscription security posture |
-
----
-
-### 💰 Azure Financial Insights
-> *Cloud spend management dashboard with glassmorphism UI.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-finops.fcruz.org-0078D4?style=for-the-badge)](https://finops.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-Azure--Financial--Insights-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/Azure-Financial-Insights)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **React.js** | v18.x | Frontend single-page application |
-| **Tailwind CSS** | v3.x | Utility-first CSS styling for custom glassmorphism components |
-| **Azure Cost Management API** | API | Real-time budget enforcement and cloud cost calculations |
-
----
-
-### 💬 CruzOps AI
-> *ChatGPT-like conversational scripting assistant for Azure made by F_Cruz.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-pscli.fcruz.org-0078D4?style=for-the-badge)](https://pscli.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-CruzOps--AI-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/CruzOps-AI)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **React.js** | v18.x | Chat interface frontend |
-| **JavaScript** | ES6+ | Client-side scripting and UI logic |
-| **Azure OpenAI** | API | Conversational generation of administration scripts |
-| **Azure CLI/PowerShell** | API | Execution target for generated administration scripts |
-
----
-
-### 💻 UniCompile
-> *Multi-language online compiler running online and offline.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-unicompile.fcruz.org-0078D4?style=for-the-badge)](https://unicompile.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-UniCompile-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/UniCompile)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **Next.js** | v15.x | Web framework for hosting and page rendering |
-| **Monaco Editor** | v0.x | Code editor component with syntax highlighting |
-| **WebAssembly** | WASM | Client-side sandboxed execution of compiler binaries |
-| **TypeScript** | v5.x | Strongly-typed app development |
-
----
-
-### 📌 Sticky Notes App
-> *Real-time synchronized dashboard notes manager.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-sticky--notes.fcruz.org-0078D4?style=for-the-badge)](https://sticky-notes.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-sticky--notes--app-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/sticky-notes-app)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **React.js** | v18.x | Interactive sticky notes user interface |
-| **Supabase** | v2.x | Real-time backend database sync |
-| **CSS3** | Native | Visual styling and card layout |
-| **JavaScript** | ES6+ | State management and event handlers |
-
----
-
-### 🔄 Converter App
-> *Privacy-friendly offline browser file conversion tool.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-convertme.fcruz.org-0078D4?style=for-the-badge)](https://convertme.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-converter--app-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/converter-app)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **React** | v18.x | Frontend interface for file upload and downloading |
-| **Vite** | v5.x | Build tool and dev server |
-| **WebAssembly** | WASM | Client-side format conversion for images, docs, and audio |
-| **JavaScript** | ES6+ | File reading and conversion logic |
-
----
-
-### 🎵 Music Player React
-> *Advanced audio player with YouTube sync and loop controls.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-music.fcruz.org-0078D4?style=for-the-badge)](https://music.fcruz.org/) [![GitHub Repo](https://img.shields.io/badge/GitHub-musicplayerreact-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/musicplayerreact)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **React** | v18.x | Custom audio player interface |
-| **Vite** | v5.x | Build tool and dev server |
-| **Semantic UI** | v2.x | Component styling framework |
-| **YouTube Web API** | API | Playing YouTube audio and video streams |
-
----
-
-### 📂 Francis AJF Portfolio
-> *Personal portfolio website showcasing skills & certificates.*
->
-> [![Live App](https://img.shields.io/badge/🌐_Live_App-fcruz.org-0078D4?style=for-the-badge)](https://fcruz.org) [![GitHub Repo](https://img.shields.io/badge/GitHub-francis--ajf--portfolio-181717?style=for-the-badge&logo=github)](https://github.com/ajf013/francis-ajf-portfolio)
-
-#### Tech Stack:
-
-| Tech Used | Version | Description of Use |
-| :--- | :--- | :--- |
-| **React.js** | v18.x | Single-page portfolio UI |
-| **Node.js** | v20.x | Backend server and build environment |
-| **JavaScript** | ES6+ | Dynamic timeline animations and rendering logic |
-| **CSS3** | Native | Layout styling and animations |
-
----
-
-
-## 📜 Certifications
-
-| Badge | Certification |
-|-------|--------------|
-| ![AZ-400](https://img.shields.io/badge/AZ--400-Azure_DevOps_Engineer_Expert-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: DevOps Engineer Expert |
-| ![AZ-305](https://img.shields.io/badge/AZ--305-Azure_Solutions_Architect_Expert-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Solutions Architect Expert |
-| ![AZ-104](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Administrator Associate |
-| ![AZ-500](https://img.shields.io/badge/AZ--500-Azure_Security_Engineer_Associate-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Security Engineer Associate |
-| ![AZ-700](https://img.shields.io/badge/AZ--700-Azure_Network_Engineer_Associate-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Network Engineer Associate |
-| ![AZ-900](https://img.shields.io/badge/AZ--900-Azure_Fundamentals-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Fundamentals |
-| ![DP-900](https://img.shields.io/badge/DP--900-Azure_Data_Fundamentals-0078D4?style=flat-square&logo=microsoft-azure) | Microsoft Certified: Azure Data Fundamentals |
-| ![CLF-001](https://img.shields.io/badge/CLF--001-AWS_Cloud_Practitioner-232F3E?style=flat-square&logo=amazon-aws) | AWS Certified: Cloud Practitioner |
-| ![MCT](https://img.shields.io/badge/MCT-Microsoft_Certified_Trainer-0078D4?style=flat-square&logo=microsoft) | Microsoft Certified Trainer (MCT) |
-
----
-
-## 📊 Stats & Analytics
-
-#### Profile Visits 
-
-![visitors](https://api.visitorbadge.io/api/visitors?path=ajf013.ajf013)
-
-More stuff about me
-
-<br >
-
-#### Coding Stats
-
-<!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-#### Github Stats 
-<img height="137px" src="https://github-readme-stats-fast.vercel.app/api?username=ajf013&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&line_height=21&text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite" />
-<img height="137px" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ajf013&hide=html&hide_title=true&hide_border=true&layout=compact&langs_count=6&exclude_repo=comp426,Redventures-Movie-Quotes&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ajf013&bg_color=ffffff&color=6600ff&line=0400ff&point=03d3d&area=true&hide_border=true" width="420" height="165" />
-
-
-### GITHUB TROPHIES
-[![trophy](https://github-profile-trophy.vercel.app/?username=ajf013)](https://github.com/ryo-ma/github-profile-trophy)<br>
-
-
-![GitHub streak stats](https://streak-stats.demolab.com/?user=ajf013)
-
-<div align="right">
-<br/>
-<br/>  
-
-[![Write into my guest book](https://img.shields.io/badge/-___%20%F0%9F%96%8B%20Write%20into%20my%20guest%20book-red?style=flat-round)](https://github.com/ajf013/ajf013/issues/new?template=Guestbook_entry.md&title=Adding+<username>+to+guestbook)
-<br/>
-[![Say Thanks!](https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg)](https://saythanks.io/to/jeni13franc@gmail.com)
-
-</div>
-
----
-
-## 🎯 What I'm Currently Focused On
-
-- 🏗️ Deepening expertise in **Cloud Solutions Architecture** (working toward AZ-305 real-world projects)
-- 🔁 Expanding **DevOps & SRE** practices — GitOps, observability, and reliability engineering
-- 🤖 Exploring **Azure AI Services** and building intelligent cloud-native applications
-- 📖 Upskilling in **FinOps** and cloud cost governance at scale
-- 🌐 **Open to new roles** in Azure Cloud, DevOps, and Cloud Architecture
-
----
-
-## 📬 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Francis_Cruz-0078D4?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ajf013-francis-cruz/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-fcruz.org-0078D4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://fcruz.org)
-[![ATS Tool](https://img.shields.io/badge/ATS_Analyzer-atsscore.fcruz.org-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://atsscore.fcruz.org)
-[![Email](https://img.shields.io/badge/Email-fcruz1301@icloud.com-0078D4?style=for-the-badge&logo=apple&logoColor=white)](mailto:fcruz1301@icloud.com)
-
-</div>
-
----
-
-<div align="center">
-<i>"Automate everything. Secure everything. Scale everything."</i>
-<br/><br/>
-⭐ <b>Always open to networking, collaboration, and cloud-focused opportunities!</b> 🚀
-</div>
+<p align="center">
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Francis Cruz — Senior Azure Infrastructure & DevOps Engineer · MCT" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ajf013&label=PROFILE%20VIEWS&color=0078D4&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/02-about.svg" width="100%" alt="About me, as a live chat" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/13-career.svg" width="100%" alt="Career pipeline timeline" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/14-terminal.svg" width="100%" alt="Azure CLI profile summary" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/03-stack.svg" width="100%" alt="Tech stack" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/04-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./profile/cards/04-languages.svg" width="49%" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/05-streak.svg" width="100%" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/06-contributions.svg" width="100%" alt="Contribution graph — Contribution Tetris" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajf013/ajf013/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajf013/ajf013/output/github-contribution-grid-snake.svg" />
+    <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/ajf013/ajf013/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./profile/cards/07-activity.svg" width="100%" alt="Contribution activity, last 60 days" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/17-weekly.svg" width="100%" alt="Weekly commit rhythm" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/15-recent.svg" width="100%" alt="Recent public GitHub activity" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/08-trophies.svg" width="100%" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/09-achievements.svg" width="100%" alt="GitHub achievements" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/10-certifications.svg" width="100%" alt="Certifications — Azure, AWS & MCT" />
+</p>
+
+<p align="center">
+  <a href="https://atsscore.fcruz.org/"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="ATS Resume Analyzer" /></a>
+  <a href="https://cloudsentry.fcruz.org/"><img src="./profile/cards/11-repo-2.svg" width="49%" alt="CloudSentry" /></a>
+  <a href="https://finops.fcruz.org/"><img src="./profile/cards/11-repo-3.svg" width="49%" alt="Azure Financial Insights" /></a>
+  <a href="https://pscli.fcruz.org/"><img src="./profile/cards/11-repo-4.svg" width="49%" alt="CruzOps AI" /></a>
+</p>
+
+<p align="center">
+  <a href="https://unicompile.fcruz.org/"><img src="./profile/cards/16-app-1-unicompile.svg" width="19.2%" alt="UniCompile" /></a>
+  <a href="https://sticky-notes.fcruz.org/"><img src="./profile/cards/16-app-2-sticky-notes.svg" width="19.2%" alt="Sticky Notes" /></a>
+  <a href="https://convertme.fcruz.org/"><img src="./profile/cards/16-app-3-converter.svg" width="19.2%" alt="Converter App" /></a>
+  <a href="https://music.fcruz.org/"><img src="./profile/cards/16-app-4-music-player.svg" width="19.2%" alt="Music Player" /></a>
+  <a href="https://fcruz.org"><img src="./profile/cards/16-app-5-portfolio.svg" width="19.2%" alt="Portfolio" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:fcruz1301@icloud.com"><img src="./profile/cards/12-link-1-email.svg" width="19.2%" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ajf013-francis-cruz/"><img src="./profile/cards/12-link-2-linkedin.svg" width="19.2%" alt="LinkedIn" /></a>
+  <a href="https://github.com/ajf013"><img src="./profile/cards/12-link-3-github.svg" width="19.2%" alt="GitHub" /></a>
+  <a href="https://fcruz.org"><img src="./profile/cards/12-link-4-portfolio.svg" width="19.2%" alt="Portfolio" /></a>
+  <a href="https://atsscore.fcruz.org/"><img src="./profile/cards/12-link-5-ats-tool.svg" width="19.2%" alt="ATS Analyzer" /></a>
+</p>
+
+<p align="center">
+  <img src="./profile/cards/12-footer.svg" width="100%" alt="Automate everything. Secure everything. Scale everything." />
+</p>
+
+<!-- Every card is an animated SVG drawn by profile/render.py and refreshed daily by .github/workflows/profile-cards.yml -->
