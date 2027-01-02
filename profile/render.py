@@ -863,7 +863,7 @@ def coding():
 
 # ─────────── 11 · PINNED-STYLE REPO CARDS (coloured) ───────────
 REPOS = [
-    ("ATS-Resume-Score-Checker", "AI resume analyzer for ATS compatibility & skill gaps powered by Azure AI.", "Python", "#3572A5", ["openai", "python", "react", "microsoftazure"], TANG),
+    ("techpulse", "Real-time engineering broadsheet PWA with cloud/AI status monitors & CVE tracker.", "JavaScript", "#f1e05a", ["javascript", "nodedotjs", "supabase", "shield"], TANG),
     ("CloudSentry", "AI-powered security & compliance scanner for Azure subscriptions.", "TypeScript", "#3178c6", ["nextdotjs", "typescript", "clerk", "googlegemini"], BUTTER),
     ("Azure-Financial-Insights", "Cloud spend & FinOps management dashboard with glassmorphism UI.", "JavaScript", "#f1e05a", ["react", "tailwindcss", "microsoftazure", "grafana"], SAGE),
     ("CruzOps-AI", "Conversational scripting assistant for Azure CLI & PowerShell.", "JavaScript", "#f1e05a", ["react", "javascript", "powershell", "openai"], BLUSH),
@@ -1015,7 +1015,7 @@ def load_recent():
         print(f"  recent activity: fallback ({type(e).__name__})")
     return [
         ("PUSH", TANG, f"{USER}/{USER}", "feat: Azure-dark animated SVG profile cards", "today"),
-        ("COMMIT", SAGE, f"{USER}/ATS-Resume-Score-Checker", "Improve Document Intelligence PDF parser", "recent"),
+        ("COMMIT", SAGE, f"{USER}/techpulse", "Update cloud/AI status monitors & CVE feed", "recent"),
         ("PR", BUTTER, f"{USER}/CloudSentry", "Dual-AI compliance summary export", "recent"),
         ("PUSH", TANG, f"{USER}/Azure-Financial-Insights", "Refine FinOps anomaly detection thresholds", "recent"),
         ("STAR", BLUSH, f"{USER}/CruzOps-AI", "Updated PowerShell prompt templates", "recent"),
@@ -1093,7 +1093,7 @@ def weekly_rhythm(st):
 
 
 # ─────────── 12 · CONNECT buttons + footer ───────────
-LINKS = [("apple", "Email"), ("linkedin", "LinkedIn"), ("github", "GitHub"), ("googlechrome", "Portfolio"), ("microsoftazure", "ATS Tool")]
+LINKS = [("apple", "Email"), ("linkedin", "LinkedIn"), ("github", "GitHub"), ("googlechrome", "Portfolio"), ("shield", "TechPulse")]
 
 
 def connect():

@@ -68,7 +68,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atsscore.fcruz.org/"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="ATS Resume Analyzer" /></a>
+  <a href="https://techpulse.fcruz.org/"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="TechPulse" /></a>
   <a href="https://cloudsentry.fcruz.org/"><img src="./profile/cards/11-repo-2.svg" width="49%" alt="CloudSentry" /></a>
   <a href="https://finops.fcruz.org/"><img src="./profile/cards/11-repo-3.svg" width="49%" alt="Azure Financial Insights" /></a>
   <a href="https://pscli.fcruz.org/"><img src="./profile/cards/11-repo-4.svg" width="49%" alt="CruzOps AI" /></a>
@@ -87,7 +87,7 @@
   <a href="https://www.linkedin.com/in/ajf013-francis-cruz/"><img src="./profile/cards/12-link-2-linkedin.svg" width="19.2%" alt="LinkedIn" /></a>
   <a href="https://github.com/ajf013"><img src="./profile/cards/12-link-3-github.svg" width="19.2%" alt="GitHub" /></a>
   <a href="https://fcruz.org"><img src="./profile/cards/12-link-4-portfolio.svg" width="19.2%" alt="Portfolio" /></a>
-  <a href="https://atsscore.fcruz.org/"><img src="./profile/cards/12-link-5-ats-tool.svg" width="19.2%" alt="ATS Analyzer" /></a>
+  <a href="https://techpulse.fcruz.org/"><img src="./profile/cards/12-link-5-techpulse.svg" width="19.2%" alt="TechPulse" /></a>
 </p>
 
 <p align="center">
